@@ -1,0 +1,265 @@
+﻿
+body {
+    font-family: 'Outfit', sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+
+.navbar {
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.anasayfa-link {
+    font-size: 20px;
+    margin: 0 8px;
+    font-weight: 600;
+    color: #023E8A;
+    transition: color 0.3s ease;
+}
+
+    .anasayfa-link:hover {
+        color: #0077B6;
+    }
+
+.baslik {
+    font-size: 100px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 20px;
+    font-weight: 800;
+}
+
+.slogan {
+    font-size: 50px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+
+.giris {
+    background: linear-gradient(to bottom, #010109, #003B95);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+
+.ozellikler-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.ozellik-kutu {
+    background: #E5F0FF;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    padding: 25px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+    .ozellik-kutu:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+
+    .ozellik-kutu p.baslik3 {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 15px;
+        color: #023E8A;
+    }
+
+    .ozellik-kutu p.aciklama {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #444;
+        margin-bottom: 15px;
+    }
+
+    .ozellik-kutu img {
+        width: 90%;
+        max-width: 220px;
+        height: 160px;
+        object-fit: cover;
+        margin: 0 auto;
+        border-radius: 12px;
+    }
+
+.fiyat-tablosu-container {
+    width: 100vw;
+    background-color: #023E8A;
+    padding: 80px 20px;
+    box-sizing: border-box;
+}
+
+    .fiyat-tablosu-container h2.fiyat_tablosu {
+        font-size: 42px !important;
+        color: #FFFFFF !important;
+        text-align: center;
+        font-weight: 800 !important;
+        margin-bottom: 50px;
+    }
+
+    .fiyat-tablosu-container .row {
+        justify-content: center;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+.pricing-table {
+    background-color: #CBF1F3 !important;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    padding: 30px;
+    color: #010109;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+    .pricing-table:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 16px 30px rgba(0,0,0,0.25);
+    }
+
+    .pricing-table h4.plan {
+        color: #010109 !important;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .pricing-table p {
+        color: #010109;
+        font-size: 16px;
+    }
+
+    .pricing-table .btn-success,
+    .pricing-table .btn-primary {
+        background: #023E8A;
+        border: none;
+        border-radius: 12px;
+        padding: 12px 25px;
+        font-size: 16px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+        .pricing-table .btn-success:hover,
+        .pricing-table .btn-primary:hover {
+            background: #0077B6;
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+
+.user-selector {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+    .user-selector input[type="number"] {
+        width: 80px;
+        height: 45px;
+        text-align: center;
+        border: 2px solid #023E8A;
+        border-radius: 12px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #023E8A;
+        background-color: #F0F8FF;
+        -moz-appearance: textfield;
+    }
+
+    .user-selector input::-webkit-outer-spin-button,
+    .user-selector input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+.footer {
+    background-color: #011F4B;
+    color: #E0E0E0;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+    .footer .footer-links a {
+        color: #E0E0E0;
+        margin: 0 15px;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+        .footer .footer-links a:hover {
+            color: #00B4D8;
+        }
+
+
+@media (min-width: 992px) {
+    .ozellikler-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .ozellikler-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        padding: 0 15px;
+    }
+
+    .baslik {
+        font-size: 70px;
+    }
+
+    .slogan {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 767px) {
+    .ozellikler-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 0 10px;
+    }
+
+    .baslik {
+        font-size: 38px;
+    }
+
+    .slogan {
+        font-size: 22px;
+    }
+
+    .pricing-table {
+        margin-bottom: 25px;
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+    .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
